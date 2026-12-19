@@ -19,6 +19,8 @@ Python, Gradio, Groq API (vision LLM), PyMuPDF, gTTS
 ## Run locally
 1. `pip install -r requirements.txt`
 2. Set your key: `$env:GROQ_API_KEY="your_key"` (Windows PowerShell)
+
+
 3. `python app.py` and open http://127.0.0.1:7860
 
 ## Safety
